@@ -1,0 +1,9 @@
+{
+  "musica_semilla": 92,
+  "escenas": [
+    {"tipo": "clip", "dur": 2.4, "archivo": "material/foto_uhaul_02.jpg", "camara": "subir", "texto": "¡HOY es Black Friday!", "posicion": "arriba", "transicion": "ninguna"},
+    {"tipo": "clip", "dur": 2.5, "archivo": "material/sacos_cajas_almacen_06.mp4", "inicio": 0.5, "texto": "Tu carrito:", "resaltado": "lleno", "posicion": "arriba", "transicion": "sacudida"},
+    {"tipo": "clip", "dur": 2.6, "archivo": "material/foto_camion_sacos_13.jpg", "estilo": "polaroid", "angulo": 5, "pie": "Listos", "texto": "Nosotros:", "resaltado": "¡listos para traerlo todo!", "posicion": "arriba", "transicion": "destello"},
+    {"tipo": "cta", "dur": 4, "modo": "escribenos", "transicion": "destello"}
+  ]
+}

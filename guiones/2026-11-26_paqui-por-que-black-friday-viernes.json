@@ -1,0 +1,13 @@
+{
+  "musica_semilla": 87,
+  "fondos": ["confeti", "ciudad", "rayos", "patron", "burbujas", "puntos"],
+  "escenas": [
+    {"tipo": "anim", "escena": "hola", "dur": 3.2, "estilo_fondo": "rayos", "transicion": "ninguna", "texto": "¿Por qué el Black Friday es un VIERNES?", "resaltado": "¡Hola, soy Paqui!"},
+    {"tipo": "punto", "dur": 4.6, "numero": "1", "etiqueta": "HOY JUEVES 26", "titulo": "Thanksgiving en USA", "texto": "Es el Día de Acción de Gracias: feriado y cena en familia.", "fondo": "ruta"},
+    {"tipo": "punto", "dur": 4.6, "numero": "2", "etiqueta": "VIERNES 27", "titulo": "Black Friday", "texto": "Al día siguiente empiezan las grandes ofertas en tiendas y online.", "fondo": "tienda"},
+    {"tipo": "punto", "dur": 4.6, "numero": "3", "etiqueta": "LUNES 30", "titulo": "Cyber Monday", "texto": "Más ofertas, sobre todo en compras online.", "fondo": "tienda"},
+    {"tipo": "punto", "dur": 4.6, "numero": "4", "etiqueta": "TIP", "titulo": "Temporada alta", "texto": "Los envíos pueden tardar un poquito más: compra con tiempo para Navidad.", "fondo": "cajas"},
+    {"tipo": "anim", "escena": "vuelo", "dur": 2.8, "estilo_fondo": "degradado", "transicion": "barrido", "texto": "Tú compras,", "resaltado": "¡nosotros lo traemos!"},
+    {"tipo": "cta", "dur": 4.5}
+  ]
+}

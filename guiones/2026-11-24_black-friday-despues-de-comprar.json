@@ -1,0 +1,13 @@
+{
+  "musica_semilla": 90,
+  "fondos": ["ciudad", "confeti", "patron", "puntos", "rayos", "burbujas"],
+  "escenas": [
+    {"tipo": "titulo", "dur": 3.8, "arriba": "¿YA COMPRASTE EN BLACK FRIDAY?", "lineas": ["Haz esto", "después de pagar"], "sub": "Guárdalo para tu próxima compra", "fondo": "tienda"},
+    {"tipo": "punto", "dur": 4.6, "numero": "1", "etiqueta": "DESPUÉS", "titulo": "Guarda factura y pedido", "texto": "Descarga la factura y guarda el número de tu pedido."},
+    {"tipo": "punto", "dur": 4.6, "numero": "2", "etiqueta": "DESPUÉS", "titulo": "Revisa la dirección", "texto": "Confirma que el envío va a tu casillero en Miami, con tu código.", "fondo": "tienda"},
+    {"tipo": "punto", "dur": 4.6, "numero": "3", "etiqueta": "DESPUÉS", "titulo": "¿Varias compras?", "texto": "Pide consolidarlas: viajan juntas en una sola caja.", "fondo": "cajas"},
+    {"tipo": "punto", "dur": 4.6, "numero": "4", "etiqueta": "DESPUÉS", "titulo": "Sigue tu paquete", "texto": "En temporada alta puede tardar un poquito más: revisa el seguimiento.", "fondo": "ruta"},
+    {"tipo": "anim", "escena": "llegada", "dur": 2.8, "estilo_fondo": "confeti", "transicion": "destello", "texto": "¡Y a esperar tu compra!", "resaltado": "Sin estrés"},
+    {"tipo": "cta", "dur": 4.5, "modo": "escribenos"}
+  ]
+}

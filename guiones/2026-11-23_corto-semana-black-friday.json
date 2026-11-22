@@ -1,0 +1,9 @@
+{
+  "musica_semilla": 85,
+  "escenas": [
+    {"tipo": "clip", "dur": 2.5, "archivo": "material/foto_cajas_rincon_17.jpg", "estilo": "polaroid", "angulo": -4, "pie": "Solo mirando", "texto": "Lunes: solo voy a MIRAR las ofertas", "posicion": "arriba", "transicion": "ninguna"},
+    {"tipo": "clip", "dur": 2.6, "archivo": "material/piso_paquetes_10.mp4", "inicio": 1.0, "texto": "Miércoles: el carrito ya va así", "posicion": "arriba", "transicion": "sacudida"},
+    {"tipo": "clip", "dur": 2.8, "archivo": "material/carga_van_03.mp4", "inicio": 1.4, "texto": "Viernes:", "resaltado": "¡llega la van con todo!", "posicion": "arriba", "transicion": "destello"},
+    {"tipo": "cta", "dur": 3, "transicion": "destello"}
+  ]
+}
