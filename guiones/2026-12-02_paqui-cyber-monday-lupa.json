@@ -1,0 +1,10 @@
+{
+  "musica_semilla": 67,
+  "escenas": [
+    {"tipo": "anim", "escena": "fila", "dur": 3.0, "estilo_fondo": "ciudad", "transicion": "ninguna", "texto": "Paqui después del Cyber Monday:", "resaltado": "¡vengo FULL!"},
+    {"tipo": "anim", "escena": "lupa", "dur": 3.2, "estilo_fondo": "puntos", "transicion": "zoom", "texto": "Inspector: ¿tres polos IGUALITOS?", "resaltado": "¡Es que estaban 3x2!"},
+    {"tipo": "anim", "escena": "aduana", "dur": 3.6, "estilo_fondo": "rayos", "transicion": "barrido", "texto": "Revisando... no sudes, no sudes", "cambio": 2.1, "texto_despues": "¡Todo en regla!"},
+    {"tipo": "anim", "escena": "llegada", "dur": 2.8, "estilo_fondo": "confeti", "transicion": "destello", "texto": "¡Llegué a Lima!", "resaltado": "Polos para toda la familia"},
+    {"tipo": "cta", "dur": 3, "transicion": "zoom"}
+  ]
+}

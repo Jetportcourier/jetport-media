@@ -1,0 +1,9 @@
+{
+  "musica_semilla": 73,
+  "escenas": [
+    {"tipo": "clip", "dur": 2.4, "archivo": "material/sacos_almacen_08.mp4", "inicio": 0.2, "texto": "Diciembre en un courier:", "resaltado": "Día 4", "posicion": "arriba", "transicion": "ninguna"},
+    {"tipo": "clip", "dur": 2.6, "archivo": "material/foto_camion_sacos_11.jpg", "camara": "alejar", "texto": "Los regalos de Navidad:", "resaltado": "¡ya van en camino!", "posicion": "arriba", "transicion": "sacudida"},
+    {"tipo": "clip", "dur": 2.8, "archivo": "material/foto_companero_desempaca_15.jpg", "estilo": "polaroid", "angulo": 4, "pie": "Con cariño", "texto": "Y nosotros:", "resaltado": "¡cuidando cada uno!", "posicion": "arriba", "transicion": "destello"},
+    {"tipo": "cta", "dur": 3, "transicion": "destello"}
+  ]
+}

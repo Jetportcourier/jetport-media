@@ -1,0 +1,13 @@
+{
+  "musica_semilla": 70,
+  "fondos": ["burbujas", "patron", "rayos", "ciudad", "puntos", "confeti"],
+  "escenas": [
+    {"tipo": "anim", "escena": "hola", "dur": 3.2, "estilo_fondo": "rayos", "transicion": "ninguna", "texto": "¿Tu compra PAGA impuestos?", "resaltado": "¡Hola, soy Paqui!"},
+    {"tipo": "punto", "dur": 4.6, "numero": "1", "etiqueta": "COURIER", "titulo": "Hasta US$200", "texto": "Si el valor FOB no pasa de US$200, no paga tributos.", "fondo": "cajas"},
+    {"tipo": "punto", "dur": 4.6, "numero": "2", "etiqueta": "COURIER", "titulo": "De US$200 a US$2,000", "texto": "Ahí sí se pagan impuestos al llegar a Perú.", "fondo": "tienda"},
+    {"tipo": "punto", "dur": 4.6, "numero": "3", "etiqueta": "COURIER", "titulo": "Más de US$2,000", "texto": "Ya necesitas una agencia de aduana.", "fondo": "ruta"},
+    {"tipo": "punto", "dur": 4.6, "numero": "4", "etiqueta": "TIP SUNAT", "titulo": "Guarda tu comprobante", "texto": "Sirve para mostrar el valor real de tu compra.", "fondo": "avion"},
+    {"tipo": "anim", "escena": "sello", "dur": 2.6, "estilo_fondo": "confeti", "transicion": "destello", "texto": "Claro y sin sustos:", "sello": "OK"},
+    {"tipo": "cta", "dur": 4.5, "modo": "escribenos"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "musica_semilla": 69,
+  "fondos": ["patron", "rayos", "ciudad", "burbujas", "confeti", "puntos"],
+  "escenas": [
+    {"tipo": "titulo", "dur": 3.8, "arriba": "¿VAS A COMPRAR EN USA O CHINA?", "lineas": ["Revisa esto", "ANTES de pagar"], "sub": "Guárdalo para tu próxima compra", "fondo": "tienda"},
+    {"tipo": "punto", "dur": 4.6, "numero": "1", "etiqueta": "ANTES", "titulo": "Talla y medidas", "texto": "Mira la tabla de tallas: en USA y China las medidas cambian.", "fondo": "tienda"},
+    {"tipo": "punto", "dur": 4.6, "numero": "2", "etiqueta": "ANTES", "titulo": "Vendedor y reseñas", "texto": "Compra a vendedores con buenas reseñas y fotos reales.", "fondo": "cajas"},
+    {"tipo": "punto", "dur": 4.6, "numero": "3", "etiqueta": "ANTES", "titulo": "Tu casillero", "texto": "Pon bien la dirección de tu casillero, con tu código.", "fondo": "avion"},
+    {"tipo": "punto", "dur": 4.6, "numero": "4", "etiqueta": "ANTES", "titulo": "¿Necesita permiso?", "texto": "Celulares: homologados por el MTC. Medicinas: permiso de Digemid.", "fondo": "ruta"},
+    {"tipo": "anim", "escena": "vuelo", "dur": 2.8, "estilo_fondo": "confeti", "transicion": "destello", "texto": "¿Todo listo?", "resaltado": "¡Ahora sí, a comprar!"},
+    {"tipo": "cta", "dur": 4.5, "modo": "escribenos"}
+  ]
+}

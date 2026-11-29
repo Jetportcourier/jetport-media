@@ -1,0 +1,9 @@
+{
+  "musica_semilla": 66,
+  "escenas": [
+    {"tipo": "clip", "dur": 2.4, "archivo": "material/foto_selfie_beso_18.jpg", "camara": "alejar", "texto": "Yo el viernes: ¡chau ofertas, ya no compro NADA!", "posicion": "arriba", "transicion": "ninguna"},
+    {"tipo": "clip", "dur": 2.6, "archivo": "material/foto_almacen_05.jpg", "estilo": "polaroid", "angulo": -5, "pie": "Cyber Monday", "texto": "Hoy lunes:", "resaltado": "¿Cyber Monday? ¡Uno más!", "posicion": "arriba", "transicion": "sacudida"},
+    {"tipo": "clip", "dur": 2.8, "archivo": "material/camion_sacos_07.mp4", "inicio": 1.0, "texto": "Nosotros:", "resaltado": "¡tranqui, lo traemos todo!", "posicion": "abajo", "transicion": "destello"},
+    {"tipo": "cta", "dur": 3, "transicion": "destello"}
+  ]
+}
