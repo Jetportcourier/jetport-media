@@ -1,0 +1,10 @@
+{
+  "musica_semilla": 68,
+  "escenas": [
+    {"tipo": "anim", "escena": "fila", "dur": 3.0, "estilo_fondo": "patron", "transicion": "ninguna", "texto": "Diciembre en la aduana:", "resaltado": "¡una fila de regalos!"},
+    {"tipo": "anim", "escena": "sonrisa", "dur": 2.8, "estilo_fondo": "burbujas", "transicion": "zoom", "texto": "Inspector: ¿y ese moño, Paqui?", "resaltado": "¡Soy regalo de Navidad!"},
+    {"tipo": "anim", "escena": "aduana", "dur": 3.6, "estilo_fondo": "rayos", "transicion": "barrido", "texto": "Revisión... calmado, Paqui, calmado", "cambio": 2.1, "texto_despues": "¡Todo en regla!"},
+    {"tipo": "anim", "escena": "llegada", "dur": 2.8, "estilo_fondo": "confeti", "transicion": "destello", "texto": "¡Llegué a casa!", "resaltado": "Justo para Navidad"},
+    {"tipo": "cta", "dur": 3, "transicion": "zoom"}
+  ]
+}

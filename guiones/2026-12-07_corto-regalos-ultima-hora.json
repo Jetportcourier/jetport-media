@@ -1,0 +1,9 @@
+{
+  "musica_semilla": 57,
+  "escenas": [
+    {"tipo": "clip", "dur": 2.4, "archivo": "material/foto_paquetes_piso_16.jpg", "camara": "bajar", "texto": "Todos en diciembre:", "resaltado": "¡ya compré TODOS los regalos!", "posicion": "arriba", "transicion": "ninguna"},
+    {"tipo": "clip", "dur": 2.6, "archivo": "material/piso_paquetes_11.mp4", "inicio": 2.0, "texto": "Los regalos:", "resaltado": "llegando todos juntos", "posicion": "arriba", "transicion": "sacudida"},
+    {"tipo": "clip", "dur": 2.8, "archivo": "material/carga_van_03.mp4", "inicio": 2.4, "texto": "Nosotros:", "resaltado": "¡modo Papá Noel activado!", "posicion": "arriba", "transicion": "destello"},
+    {"tipo": "cta", "dur": 3, "transicion": "destello"}
+  ]
+}

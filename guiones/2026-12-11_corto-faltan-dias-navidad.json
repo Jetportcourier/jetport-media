@@ -1,0 +1,9 @@
+{
+  "musica_semilla": 53,
+  "escenas": [
+    {"tipo": "clip", "dur": 2.4, "archivo": "material/paquetes_uhaul_01.mp4", "inicio": 0.5, "texto": "POV: faltan 2 semanas para Navidad", "posicion": "arriba", "transicion": "ninguna"},
+    {"tipo": "clip", "dur": 2.6, "archivo": "material/foto_balanza_04.jpg", "estilo": "polaroid", "angulo": -4, "pie": "Pesado", "texto": "Tu regalo:", "resaltado": "¡pesadito y en camino!", "posicion": "arriba", "transicion": "sacudida"},
+    {"tipo": "clip", "dur": 2.8, "archivo": "material/foto_camion_sacos_12.jpg", "estilo": "polaroid", "angulo": 5, "pie": "Ya viaja", "texto": "Tú:", "resaltado": "¡salvaste la Navidad!", "posicion": "arriba", "transicion": "destello"},
+    {"tipo": "cta", "dur": 3, "transicion": "destello"}
+  ]
+}

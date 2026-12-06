@@ -1,0 +1,13 @@
+{
+  "musica_semilla": 74,
+  "fondos": ["ciudad", "puntos", "confeti", "patron", "rayos", "burbujas"],
+  "escenas": [
+    {"tipo": "titulo", "dur": 3.8, "arriba": "¿COMPRAS REGALOS EN USA?", "lineas": ["No cometas", "estos 4 errores"], "sub": "Guárdalo para tu próxima compra", "fondo": "tienda"},
+    {"tipo": "punto", "dur": 4.6, "numero": "1", "etiqueta": "ERROR", "titulo": "Dejarlo para el final", "texto": "En diciembre todo va más lento: compra lo antes posible.", "fondo": "ruta"},
+    {"tipo": "punto", "dur": 4.6, "numero": "2", "etiqueta": "ERROR", "titulo": "Adivinar la talla", "texto": "Las tallas de USA son distintas: revisa la tabla de medidas.", "fondo": "tienda"},
+    {"tipo": "punto", "dur": 4.6, "numero": "3", "etiqueta": "ERROR", "titulo": "Baterías sueltas", "texto": "Las baterías de litio sueltas tienen restricciones para el envío.", "fondo": "avion"},
+    {"tipo": "punto", "dur": 4.6, "numero": "4", "etiqueta": "ERROR", "titulo": "Botar el comprobante", "texto": "Guárdalo: muestra el valor real de tu compra.", "fondo": "cajas"},
+    {"tipo": "anim", "escena": "llegada", "dur": 2.8, "estilo_fondo": "confeti", "transicion": "destello", "texto": "Así tu regalo llega", "resaltado": "¡sin sustos!"},
+    {"tipo": "cta", "dur": 4.5, "modo": "escribenos"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "musica_semilla": 71,
+  "fondos": ["puntos", "ciudad", "burbujas", "rayos", "patron", "confeti"],
+  "escenas": [
+    {"tipo": "anim", "escena": "hola", "dur": 3.2, "estilo_fondo": "rayos", "transicion": "ninguna", "texto": "¿Tu regalo llegará antes de Navidad?", "resaltado": "¡Hola, soy Paqui!"},
+    {"tipo": "punto", "dur": 4.6, "numero": "1", "etiqueta": "DENTRO DE USA", "titulo": "Ojo con las fechas", "texto": "USPS recomienda enviar por servicio estándar hasta el 17 de diciembre.", "fondo": "ruta"},
+    {"tipo": "punto", "dur": 4.6, "numero": "2", "etiqueta": "TIP", "titulo": "Compra ya", "texto": "La tienda tarda en enviar a tu casillero en Miami, y luego viaja a Perú.", "fondo": "tienda"},
+    {"tipo": "punto", "dur": 4.6, "numero": "3", "etiqueta": "TIP", "titulo": "Envío más rápido", "texto": "Si la tienda lo ofrece, elige un envío más rápido hasta Miami.", "fondo": "avion"},
+    {"tipo": "punto", "dur": 4.6, "numero": "4", "etiqueta": "TIP", "titulo": "Sigue tu paquete", "texto": "Revisa el seguimiento para saber cuándo llegó a tu casillero.", "fondo": "cajas"},
+    {"tipo": "anim", "escena": "vuelo", "dur": 2.8, "estilo_fondo": "confeti", "transicion": "barrido", "texto": "Tú compras con tiempo,", "resaltado": "¡nosotros lo traemos!"},
+    {"tipo": "cta", "dur": 4.5}
+  ]
+}

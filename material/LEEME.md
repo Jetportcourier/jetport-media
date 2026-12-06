@@ -22,7 +22,7 @@ Registro de clips (qué se ve y segundos útiles):
 | sacos_cajas_almacen_06.mp4 | Almacén: sacos blancos y cajas apiladas, paneo (636x848, 10,6 s) | 0–10,6 (todo) |
 | camion_sacos_07.mp4 | Camión retrocediendo lleno de sacos blancos (368x496, 7 s). PLACA DIFUMINADA (recuadro gris abajo al centro) | 0–7; poner texto "abajo" para tapar el difuminado |
 | sacos_almacen_08.mp4 | Fila de sacos blancos en almacén (636x848, 2,8 s) | 0–2,8 |
-| piso_paquetes_09..12.mp4 | Piso de oficina lleno de cajas y sobres, paneo (478x850, 12 / 10 / 11 / 6,7 s) | todo; etiquetas ilegibles a esta resolución. AVISO 29/11: en piso_paquetes_12 se lee un número "7194xx" en una caja: no usar a pantalla completa ni con zoom |
+| piso_paquetes_09..12.mp4 | Piso de oficina lleno de cajas y sobres, paneo (478x850, 12 / 10 / 11 / 6,7 s) | todo; etiquetas ilegibles a esta resolución. AVISO 29/11 y 06/12: en piso_paquetes_12 y en piso_paquetes_09 (desde ~6 s, número "2479xx") se lee un número "7194xx" en una caja: no usar a pantalla completa ni con zoom |
 | presentadora_senala_13..15.mp4 | Chica del equipo (polo negro/blanco) habla y señala la pila de cajas (4,4 / 5,1 / 4,5 s, con voz sin revisar) | todo; usar sin su audio |
 | presentadora_caja_16..22.mp4 | Chica del equipo sostiene caja con logo Jetport y la acerca a la cámara al final (3–4,6 s; 16–19 polo negro/blanco, 20–22 polo blanco) | todo; el acercamiento final solo muestra el logo |
 | foto_camion_sacos_11..13.jpg | Interior del camión lleno de sacos blancos | foto |
