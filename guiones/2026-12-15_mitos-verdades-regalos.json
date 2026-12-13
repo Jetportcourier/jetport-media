@@ -1,0 +1,13 @@
+{
+  "musica_semilla": 54,
+  "fondos": ["burbujas", "rayos", "patron", "ciudad", "confeti", "puntos"],
+  "escenas": [
+    {"tipo": "titulo", "dur": 3.8, "arriba": "¿TRAES REGALOS DE USA?", "lineas": ["¿Mito o", "verdad?"], "sub": "Guárdalo para tu próxima compra", "fondo": "tienda"},
+    {"tipo": "punto", "dur": 4.6, "numero": "1", "etiqueta": "MITO", "titulo": "\"No puedo traer perfumes\"", "texto": "Sí puedes: hasta 4 unidades se consideran uso personal.", "fondo": "tienda"},
+    {"tipo": "punto", "dur": 4.6, "numero": "2", "etiqueta": "VERDAD", "titulo": "Hasta US$200 FOB", "texto": "Por courier, esas compras no pagan tributos.", "fondo": "cajas"},
+    {"tipo": "punto", "dur": 4.6, "numero": "3", "etiqueta": "VERDAD", "titulo": "Celulares homologados", "texto": "El modelo debe estar homologado por el MTC.", "fondo": "avion"},
+    {"tipo": "punto", "dur": 4.6, "numero": "4", "etiqueta": "MITO", "titulo": "\"Las baterías van igual\"", "texto": "Las baterías de litio sueltas tienen restricciones para el envío.", "fondo": "ruta"},
+    {"tipo": "anim", "escena": "llegada", "dur": 2.8, "estilo_fondo": "confeti", "transicion": "destello", "texto": "Ahora ya sabes,", "resaltado": "¡a regalar sin sustos!"},
+    {"tipo": "cta", "dur": 4.5, "modo": "escribenos"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "musica_semilla": 64,
+  "escenas": [
+    {"tipo": "clip", "dur": 2.4, "archivo": "material/foto_uhaul_02.jpg", "camara": "paneo_der", "texto": "El último viernes antes de Navidad:", "posicion": "arriba", "transicion": "ninguna"},
+    {"tipo": "clip", "dur": 2.6, "archivo": "material/piso_paquetes_10.mp4", "inicio": 3.0, "texto": "La oficina:", "resaltado": "¡taller de Papá Noel!", "posicion": "arriba", "transicion": "sacudida"},
+    {"tipo": "clip", "dur": 2.8, "archivo": "material/foto_camion_sacos_13.jpg", "camara": "alejar", "texto": "Y todo:", "resaltado": "¡listo para entregar!", "posicion": "arriba", "transicion": "destello"},
+    {"tipo": "cta", "dur": 3, "transicion": "destello"}
+  ]
+}

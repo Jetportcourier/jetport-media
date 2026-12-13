@@ -1,0 +1,9 @@
+{
+  "musica_semilla": 52,
+  "escenas": [
+    {"tipo": "clip", "dur": 2.4, "archivo": "material/foto_cajas_rincon_17.jpg", "camara": "acercar", "texto": "Yo a 10 días de Navidad:", "resaltado": "¿y mi regalo?", "posicion": "arriba", "transicion": "ninguna"},
+    {"tipo": "clip", "dur": 2.6, "archivo": "material/sacos_cajas_almacen_06.mp4", "inicio": 1.2, "texto": "Mi regalo:", "resaltado": "¡ya en Lima, tranqui!", "posicion": "arriba", "transicion": "sacudida"},
+    {"tipo": "clip", "dur": 2.8, "archivo": "material/foto_companero_desempaca_14.jpg", "estilo": "polaroid", "angulo": -5, "pie": "Con cuidado", "texto": "Nosotros:", "resaltado": "¡preparándolo para ti!", "posicion": "arriba", "transicion": "destello"},
+    {"tipo": "cta", "dur": 3, "transicion": "destello"}
+  ]
+}

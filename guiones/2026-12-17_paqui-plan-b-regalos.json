@@ -1,0 +1,13 @@
+{
+  "musica_semilla": 78,
+  "fondos": ["confeti", "patron", "rayos", "burbujas", "ciudad", "puntos"],
+  "escenas": [
+    {"tipo": "anim", "escena": "hola", "dur": 3.2, "estilo_fondo": "rayos", "transicion": "ninguna", "texto": "¿Se te pasó comprar el regalo?", "resaltado": "¡Hola, soy Paqui!"},
+    {"tipo": "punto", "dur": 4.6, "numero": "1", "etiqueta": "PLAN B", "titulo": "Regalo de Año Nuevo", "texto": "Si no llega para el 25, ¡que sea tu regalo de Año Nuevo!", "fondo": "tienda"},
+    {"tipo": "punto", "dur": 4.6, "numero": "2", "etiqueta": "PLAN B", "titulo": "Bajada de Reyes", "texto": "El 6 de enero también es buena fecha para regalar.", "fondo": "ruta"},
+    {"tipo": "punto", "dur": 4.6, "numero": "3", "etiqueta": "TIP", "titulo": "Junta tus compras", "texto": "Pide consolidarlas en tu casillero: viajan juntas en una caja.", "fondo": "cajas"},
+    {"tipo": "punto", "dur": 4.6, "numero": "4", "etiqueta": "TIP", "titulo": "Avisa con una tarjeta", "texto": "Regala una tarjeta que diga: ¡tu regalo ya viene en camino!", "fondo": "avion"},
+    {"tipo": "anim", "escena": "vuelo", "dur": 2.8, "estilo_fondo": "confeti", "transicion": "barrido", "texto": "Tarde o temprano,", "resaltado": "¡tu regalo llega!"},
+    {"tipo": "cta", "dur": 4.5}
+  ]
+}

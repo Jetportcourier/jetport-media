@@ -1,0 +1,10 @@
+{
+  "musica_semilla": 55,
+  "escenas": [
+    {"tipo": "anim", "escena": "vuelo", "dur": 3.0, "estilo_fondo": "ciudad", "transicion": "ninguna", "texto": "Paqui volando a Perú en diciembre:", "resaltado": "¡más rápido que el trineo!"},
+    {"tipo": "anim", "escena": "rayosx", "dur": 3.6, "estilo_fondo": "puntos", "transicion": "zoom", "texto": "Rayos X... ¡que no vean la sorpresa!", "cambio": 2.1, "texto_despues": "¡Shhh, es un regalo!"},
+    {"tipo": "anim", "escena": "sello", "dur": 2.6, "estilo_fondo": "confeti", "transicion": "destello", "texto": "¡Todo en regla!", "sello": "OK"},
+    {"tipo": "anim", "escena": "llegada", "dur": 2.8, "estilo_fondo": "burbujas", "transicion": "barrido", "texto": "¡Directo al árbol!", "resaltado": "Sorpresa a salvo"},
+    {"tipo": "cta", "dur": 3, "transicion": "zoom"}
+  ]
+}
