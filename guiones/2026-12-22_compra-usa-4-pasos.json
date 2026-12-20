@@ -1,0 +1,13 @@
+{
+  "musica_semilla": 42,
+  "fondos": ["patron", "confeti", "ciudad", "rayos", "puntos", "burbujas"],
+  "escenas": [
+    {"tipo": "titulo", "dur": 3.8, "arriba": "¿TE REGALARON PLATA EN NAVIDAD?", "lineas": ["Así compras", "en USA"], "sub": "Guárdalo para tu próxima compra", "fondo": "tienda"},
+    {"tipo": "punto", "dur": 4.6, "numero": "1", "etiqueta": "PASO", "titulo": "Tu casillero", "texto": "Regístrate y recibe tu dirección en Miami con tu código.", "fondo": "avion"},
+    {"tipo": "punto", "dur": 4.6, "numero": "2", "etiqueta": "PASO", "titulo": "Compra online", "texto": "En la tienda, pon la dirección de tu casillero como envío.", "fondo": "tienda"},
+    {"tipo": "punto", "dur": 4.6, "numero": "3", "etiqueta": "PASO", "titulo": "Viaja a Perú", "texto": "Nosotros lo recibimos en Miami y lo traemos.", "fondo": "ruta"},
+    {"tipo": "punto", "dur": 4.6, "numero": "4", "etiqueta": "PASO", "titulo": "¡Lo recibes!", "texto": "Tu compra llega a Lima, lista para ti.", "fondo": "cajas"},
+    {"tipo": "anim", "escena": "llegada", "dur": 2.8, "estilo_fondo": "confeti", "transicion": "destello", "texto": "Así de fácil:", "resaltado": "¡a estrenar!"},
+    {"tipo": "cta", "dur": 4.5, "modo": "escribenos"}
+  ]
+}

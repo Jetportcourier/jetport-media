@@ -1,0 +1,9 @@
+{
+  "musica_semilla": 45,
+  "escenas": [
+    {"tipo": "clip", "dur": 2.4, "archivo": "material/foto_cajas_rincon_17.jpg", "camara": "bajar", "texto": "25 de diciembre:", "resaltado": "¡misión cumplida!", "posicion": "arriba", "transicion": "ninguna"},
+    {"tipo": "clip", "dur": 2.6, "archivo": "material/foto_van_cargada_09.jpg", "estilo": "polaroid", "angulo": 5, "pie": "Entregado", "texto": "Todos los regalos:", "resaltado": "¡entregados!", "posicion": "arriba", "transicion": "sacudida"},
+    {"tipo": "clip", "dur": 2.8, "archivo": "material/foto_selfie_beso_18.jpg", "camara": "alejar", "texto": "De todo el equipo:", "resaltado": "¡Feliz Navidad!", "posicion": "arriba", "transicion": "destello"},
+    {"tipo": "cta", "dur": 3, "transicion": "destello"}
+  ]
+}

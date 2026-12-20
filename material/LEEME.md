@@ -8,14 +8,14 @@ Registro de clips (qué se ve y segundos útiles):
 | Archivo | Qué se ve | Segundos útiles |
 |---|---|---|
 | paquetes_uhaul_01.mp4 | Paneo por cajas U-Haul apiladas con etiquetas (480x854, 8,3 s, sin voz) | 0–8 (todo). Etiquetas ilegibles a esta resolución |
-| paquetes_almacen_02.mp4 | Paneo por almacén con cajas azules "S" apiladas, piso rojo (480x854, 16,3 s) | 0–12; de 12 s en adelante acerca etiquetas: no usar |
+| paquetes_almacen_02.mp4 | Paneo por almacén con cajas azules "S" apiladas, piso rojo (480x854, 16,3 s) | 0–12; de 12 s en adelante acerca etiquetas: no usar. AVISO 20/12: ya en el segundo 1 se lee "WR-142xx" a pantalla completa: mejor no usar |
 | carga_van_03.mp4 | Chica del equipo bajando cajas de la van y llevándolas a la oficina (480x854, 11,7 s) | 0–8; al final enfoca una etiqueta de cerca: no usar |
 | presentadora_almacen_04.mp4 | Chica del equipo de pie frente a pared de cajas, hablando a cámara (5,2 s, audio fuerte: voz o música, sin revisar) | 0–5. Usar sin su audio salvo que el dueño confirme qué dice |
 | presentadora_almacen_05.mp4 | Igual que 04, otra toma (5,9 s) | 0–5,9. Mismo aviso de audio |
 | foto_uhaul_02.jpg | Pasillo de cajas U-Haul hasta el techo | foto |
 | foto_almacen_03.jpg | Cajas U-Haul apiladas junto a banner de la marca | NO USAR (15/11): una etiqueta muestra el NOMBRE de una clienta legible a pantalla completa |
 | foto_balanza_04.jpg | Cajas U-Haul junto a la balanza | foto |
-| foto_almacen_05.jpg | Pared de cajas azules "S" | foto |
+| foto_almacen_05.jpg | Pared de cajas azules "S" | foto; AVISO 20/12: se leen códigos "WR-142xx" en las etiquetas: no usar a pantalla completa ni con zoom |
 | foto_camion_07.jpg | Camión cargado de cajas al aire libre | foto |
 | foto_van_cargada_09.jpg | Van abierta llena de cajas (incluye caja HP) | foto; con zoom se leen números de etiquetas (7619xx): no acercar |
 | foto_camion_07.jpg (aviso 08/11) | con zoom se lee "WR-13878" y un nombre escrito a mano | no acercar ni panear |

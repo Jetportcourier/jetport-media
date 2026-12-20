@@ -1,0 +1,10 @@
+{
+  "musica_semilla": 40,
+  "escenas": [
+    {"tipo": "anim", "escena": "lupa", "dur": 3.2, "estilo_fondo": "puntos", "transicion": "ninguna", "texto": "Inspector: ¿y ese gorro de Papá Noel?", "resaltado": "¡Es mi uniforme navideño!"},
+    {"tipo": "anim", "escena": "aduana", "dur": 3.6, "estilo_fondo": "rayos", "transicion": "zoom", "texto": "¿Llegaré a la cena? ¿Llegaré a la cena?", "cambio": 2.1, "texto_despues": "¡Todo en regla!"},
+    {"tipo": "anim", "escena": "vuelo", "dur": 2.8, "estilo_fondo": "ciudad", "transicion": "barrido", "texto": "Modo trineo:", "resaltado": "¡activado!"},
+    {"tipo": "anim", "escena": "llegada", "dur": 2.8, "estilo_fondo": "confeti", "transicion": "destello", "texto": "¡Llegué a la cena navideña!", "resaltado": "¿Hay panetón?"},
+    {"tipo": "cta", "dur": 3, "transicion": "zoom"}
+  ]
+}

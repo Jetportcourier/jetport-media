@@ -1,0 +1,13 @@
+{
+  "musica_semilla": 43,
+  "fondos": ["ciudad", "burbujas", "confeti", "patron", "rayos", "puntos"],
+  "escenas": [
+    {"tipo": "anim", "escena": "hola", "dur": 3.2, "estilo_fondo": "confeti", "transicion": "ninguna", "texto": "¡4 tips para comprar mejor en 2027!", "resaltado": "¡Hola, soy Paqui!"},
+    {"tipo": "punto", "dur": 4.6, "numero": "1", "etiqueta": "TIP 2027", "titulo": "Compra con tiempo", "texto": "Para fechas especiales, no lo dejes para el final.", "fondo": "ruta"},
+    {"tipo": "punto", "dur": 4.6, "numero": "2", "etiqueta": "TIP 2027", "titulo": "Junta tus compras", "texto": "Consolidadas en tu casillero, viajan en una sola caja.", "fondo": "cajas"},
+    {"tipo": "punto", "dur": 4.6, "numero": "3", "etiqueta": "TIP 2027", "titulo": "Revisa el valor", "texto": "Por courier, hasta US$200 FOB no paga tributos.", "fondo": "tienda"},
+    {"tipo": "punto", "dur": 4.6, "numero": "4", "etiqueta": "TIP 2027", "titulo": "Guarda tu comprobante", "texto": "Muestra el valor real de tu compra.", "fondo": "avion"},
+    {"tipo": "anim", "escena": "vuelo", "dur": 2.8, "estilo_fondo": "confeti", "transicion": "barrido", "texto": "¡Feliz Nochebuena!", "resaltado": "Nos vemos en 2027"},
+    {"tipo": "cta", "dur": 4.5}
+  ]
+}

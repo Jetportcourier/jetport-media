@@ -1,0 +1,9 @@
+{
+  "musica_semilla": 41,
+  "escenas": [
+    {"tipo": "clip", "dur": 2.4, "archivo": "material/sacos_almacen_08.mp4", "inicio": 0.2, "texto": "Semana de Navidad en un courier:", "resaltado": "¡LUNES!", "posicion": "arriba", "transicion": "ninguna"},
+    {"tipo": "clip", "dur": 2.6, "archivo": "material/camion_sacos_07.mp4", "inicio": 2.0, "texto": "Llega el camión:", "resaltado": "¡más regalos!", "posicion": "abajo", "transicion": "sacudida"},
+    {"tipo": "clip", "dur": 2.8, "archivo": "material/foto_companero_desempaca_15.jpg", "estilo": "polaroid", "angulo": -4, "pie": "Ayudante de Papá Noel", "texto": "El equipo:", "resaltado": "¡duendes oficiales!", "posicion": "arriba", "transicion": "destello"},
+    {"tipo": "cta", "dur": 3, "transicion": "destello"}
+  ]
+}
