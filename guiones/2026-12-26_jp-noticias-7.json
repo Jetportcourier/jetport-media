@@ -9,14 +9,14 @@
    "subt_cortos": true,
    "lineas": [
     [
-     0.15,
-     1.4,
+     0.17,
+     1.14,
      "lucho",
      "¡*Último* minuto!"
     ],
     [
-     1.6,
-     4.4,
+     1.38,
+     4.18,
      "lucho",
      "¡Pasó la Navidad y llega el *2027*!"
     ]
@@ -109,6 +109,12 @@
      0.2,
      "sello"
     ]
+   ],
+   "voces": [
+    [
+     0.1,
+     "material/voces/noticias7/l1.mp3"
+    ]
    ]
   },
   {
@@ -133,25 +139,25 @@
   {
    "tipo": "anim",
    "escena": "show",
-   "dur": 7.4,
+   "dur": 9.3,
    "transicion": "barrido",
    "subt_cortos": true,
    "lineas": [
     [
      0.1,
-     1.0,
+     1.46,
      "lucho",
      "*Primera* noticia:"
     ],
     [
-     1.3,
-     4.3,
+     1.54,
+     5.62,
      "lucho",
      "la SUNAT alertó este año sobre importaciones con *datos de terceros*."
     ],
     [
-     4.5,
-     7.1,
+     6.1,
+     8.9,
      "lucho",
      "¿Ves una compra que *no hiciste*? ¡*Repórtala*!"
     ]
@@ -174,7 +180,7 @@
      "tipo": "zocalo",
      "tag": "ALERTA",
      "texto": "SUNAT: ojo con importaciones a tu nombre",
-     "desde": 0.3
+     "desde": 0.38
     },
     {
      "tipo": "ticker",
@@ -195,29 +201,29 @@
      "z": 1,
      "expr": [
       [
-       0,
+       0.0,
        "serio"
       ],
       [
-       4.5,
+       5.66,
        "sorpresa"
       ],
       [
-       5.5,
+       6.91,
        "risa"
       ]
      ],
      "brazos": [
       [
-       0,
+       0.0,
        "papeles"
       ],
       [
-       1.3,
+       1.63,
        "senala"
       ],
       [
-       4.5,
+       5.66,
        "arriba"
       ]
      ]
@@ -225,12 +231,18 @@
    ],
    "sfx": [
     [
-     0.1,
+     0.13,
      "swish"
     ],
     [
-     4.5,
+     5.66,
      "pop"
+    ]
+   ],
+   "voces": [
+    [
+     0.1,
+     "material/voces/noticias7/l2.mp3"
     ]
    ]
   },
@@ -243,13 +255,13 @@
    "lineas": [
     [
      0.1,
-     2.4,
+     2.34,
      "lucho",
      "Vamos a la *aduana* en Lima, con..."
     ],
     [
      2.6,
-     3.4,
+     3.14,
      "lucho",
      "¡*Vale*!"
     ]
@@ -308,36 +320,42 @@
      2.6,
      "swish"
     ]
+   ],
+   "voces": [
+    [
+     0.1,
+     "material/voces/noticias7/l3.mp3"
+    ]
    ]
   },
   {
    "tipo": "anim",
    "escena": "show",
-   "dur": 9.0,
+   "dur": 13.5,
    "transicion": "deslizar",
    "subt_cortos": true,
    "lineas": [
     [
-     0.2,
-     1.2,
+     0.28,
+     1.36,
      "vale",
      "¡Gracias, *Lucho*!"
     ],
     [
-     1.4,
-     4.0,
+     1.56,
+     8.76,
      "vale",
      "Para tus compras de *2027*: por courier, hasta *200 dólares* FOB no pagas tributos."
     ],
     [
-     4.2,
-     6.6,
+     8.8,
+     10.92,
      "vale",
      "¡Y guarda siempre tu *comprobante*!"
     ],
     [
-     6.9,
-     8.8,
+     11.6,
+     13.0,
      "vale",
      "¡Feliz *Año Nuevo*!"
     ]
@@ -354,7 +372,7 @@
      "tipo": "zocalo",
      "tag": "EN VIVO",
      "texto": "Vale · reportera de aduanas",
-     "desde": 0.4
+     "desde": 0.6
     },
     {
      "tipo": "ticker",
@@ -371,11 +389,11 @@
      "quien": "vale",
      "x": [
       [
-       0,
+       0.0,
        1300
       ],
       [
-       0.5,
+       0.75,
        540
       ]
      ],
@@ -384,37 +402,37 @@
      "z": 1,
      "expr": [
       [
-       0,
+       0.0,
        "feliz"
       ],
       [
-       4.8,
+       7.2,
        "guino"
       ],
       [
-       5.6,
+       8.4,
        "feliz"
       ],
       [
-       6.9,
+       10.35,
        "risa"
       ]
      ],
      "brazos": [
       [
-       0,
+       0.0,
        "habla"
       ],
       [
-       1.4,
+       2.1,
        "tablet"
       ],
       [
-       4.8,
+       7.2,
        "habla"
       ],
       [
-       6.9,
+       10.35,
        "pulgar"
       ]
      ]
@@ -422,12 +440,18 @@
    ],
    "sfx": [
     [
-     0.1,
+     0.15,
      "swish"
     ],
     [
-     6.9,
+     10.35,
      "ding"
+    ]
+   ],
+   "voces": [
+    [
+     0.2,
+     "material/voces/noticias7/v1.mp3"
     ]
    ]
   },
@@ -440,13 +464,13 @@
    "lineas": [
     [
      0.1,
-     1.8,
+     1.38,
      "lucho",
      "Y desde *Miami*..."
     ],
     [
-     2.0,
-     3.2,
+     1.46,
+     2.5,
      "lucho",
      "¡*Jetito*!"
     ]
@@ -505,30 +529,36 @@
      2.0,
      "swish"
     ]
+   ],
+   "voces": [
+    [
+     0.1,
+     "material/voces/noticias7/l4.mp3"
+    ]
    ]
   },
   {
    "tipo": "anim",
    "escena": "show",
-   "dur": 9.0,
+   "dur": 8.2,
    "transicion": "deslizar",
    "subt_cortos": true,
    "lineas": [
     [
-     0.2,
-     3.2,
+     0.28,
+     3.56,
      "jetito",
      "¡Lucho! En Miami ya llegan las compras de *Año Nuevo*..."
     ],
     [
-     4.4,
-     6.2,
+     3.79,
+     5.8,
      "jetito",
      "¡Uy! ¡Me cayó la *serpentina*!"
     ],
     [
-     6.8,
-     8.6,
+     6.52,
+     7.56,
      "jetito",
      "¡Devuelvo la *señal*!"
     ]
@@ -539,7 +569,7 @@
     },
     {
      "tipo": "cajas_caen",
-     "desde": 3.6,
+     "desde": 3.28,
      "n": 14,
      "cada": 0.13,
      "techo": 1150,
@@ -553,8 +583,8 @@
      "y": 930,
      "r": 200,
      "anim": "cae",
-     "desde": 4.3,
-     "hasta": 9.0,
+     "desde": 3.92,
+     "hasta": 8.2,
      "capa": "frente"
     },
     {
@@ -564,8 +594,8 @@
      "y": 700,
      "r": 120,
      "anim": "gira",
-     "desde": 5.0,
-     "hasta": 9.0,
+     "desde": 4.56,
+     "hasta": 8.2,
      "capa": "frente"
     },
     {
@@ -576,7 +606,7 @@
      "tipo": "zocalo",
      "tag": "EN VIVO",
      "texto": "Jetito · reportero en Miami",
-     "desde": 0.4
+     "desde": 0.36
     },
     {
      "tipo": "ticker",
@@ -593,11 +623,11 @@
      "quien": "jetito",
      "x": [
       [
-       0,
+       0.0,
        1300
       ],
       [
-       0.6,
+       0.55,
        560
       ]
      ],
@@ -624,15 +654,15 @@
      ],
      "expr": [
       [
-       0,
+       0.0,
        "feliz"
       ],
       [
-       4.3,
+       3.92,
        "panico"
       ],
       [
-       6.3,
+       5.74,
        "risa"
       ]
      ],
@@ -641,42 +671,48 @@
    ],
    "sacudir": [
     [
-     4.3,
-     5.0,
+     3.917777777777777,
+     4.555555555555555,
      16
     ]
    ],
    "sfx": [
     [
-     0.1,
+     0.09,
      "swish"
     ],
     [
-     4.35,
+     3.96,
      "crash"
     ],
     [
-     5.0,
+     4.56,
      "boing"
+    ]
+   ],
+   "voces": [
+    [
+     0.2,
+     "material/voces/noticias7/j1.mp3"
     ]
    ]
   },
   {
    "tipo": "anim",
    "escena": "show",
-   "dur": 5.6,
+   "dur": 7.1,
    "transicion": "zoom",
    "subt_cortos": true,
    "lineas": [
     [
-     0.3,
-     2.9,
+     0.28,
+     3.96,
      "paqui",
      "¡Gracias por viajar con nosotros en *2026*!"
     ],
     [
-     3.2,
-     5.4,
+     4.26,
+     6.74,
      "lucho",
      "¡*Síguenos* para más JP Noticias!"
     ]
@@ -705,7 +741,7 @@
       26
      ],
      "parpadea": false,
-     "desde": 0.3
+     "desde": 0.38
     },
     {
      "tipo": "ticker",
@@ -726,29 +762,29 @@
      "z": 1,
      "expr": [
       [
-       0,
+       0.0,
        "sorpresa"
       ],
       [
-       0.8,
+       1.01,
        "feliz"
       ],
       [
-       3.2,
+       4.06,
        "risa"
       ]
      ],
      "brazos": [
       [
-       0,
+       0.0,
        "arriba"
       ],
       [
-       0.8,
+       1.01,
        "mesa"
       ],
       [
-       3.2,
+       4.06,
        "saluda"
       ]
      ]
@@ -775,21 +811,21 @@
      ],
      "expr": [
       [
-       0,
+       0.0,
        "feliz"
       ],
       [
-       3.2,
+       4.06,
        "risa"
       ]
      ],
      "brazos": [
       [
-       0,
+       0.0,
        "arriba"
       ],
       [
-       1.0,
+       1.27,
        "habla"
       ]
      ],
@@ -803,12 +839,22 @@
    ],
    "sfx": [
     [
-     0.1,
+     0.13,
      "pop"
     ],
     [
-     3.2,
+     4.06,
      "tada"
+    ]
+   ],
+   "voces": [
+    [
+     0.2,
+     "material/voces/noticias7/p1.mp3"
+    ],
+    [
+     4.1,
+     "material/voces/noticias7/l5.mp3"
     ]
    ]
   },
