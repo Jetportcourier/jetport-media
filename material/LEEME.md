@@ -53,3 +53,8 @@ cuando el dueño lo diga, anotarlo en esta tabla para poner subtítulos.
 
 CALIDAD (dueño 21/10/2026): las tomas presentadora_* (lote 21/10) se ven muy mal en pantalla completa y el dueño rechazó
 los cortos hechos con ellas. NO usarlas hasta que lleguen tomas en HD; si hace falta una, máximo 1,5 s y sin acercar.
+
+## Donaciones Navidad (21/12/2026)
+- foto_donaciones_panetones_19.jpg: panetones en bolsas rojas sobre cajas "Feliz Navidad", banner Jetport detrás. Lote del panetón visible (dato de producto, no de cliente).
+- foto_donaciones_canastas_20.jpg: canastas apiladas. RECORTADA: el original tenía bajo la mesa cajas con números legibles (760739, UN3481); no usar el original.
+- donaciones_canastas_21.mp4 (8,4 s, vertical, sin audio): paneo por las canastas (0–4 s) y los panetones con el banner (4,5–8,4 s).

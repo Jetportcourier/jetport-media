@@ -1,0 +1,16 @@
+{
+  "musica_semilla": 34,
+  "fondos": ["ciudad", "confeti", "burbujas"],
+  "escenas": [
+    {"tipo": "clip", "dur": 3.2, "archivo": "material/donaciones_canastas_21.mp4", "inicio": 4.6,
+     "texto": "Esta Navidad, nadie sin su panetón", "posicion": "arriba", "pulso": false, "transicion": "ninguna"},
+    {"tipo": "clip", "dur": 3.2, "archivo": "material/foto_donaciones_canastas_20.jpg", "estilo": "polaroid",
+     "pie": "Canastas listas", "angulo": -3, "texto": "Canastas y panetones para compartir", "posicion": "arriba", "pulso": false, "transicion": "barrido"},
+    {"tipo": "clip", "dur": 3.0, "archivo": "material/donaciones_canastas_21.mp4", "inicio": 0.3,
+     "texto": "Para personas en situación de calle", "posicion": "arriba", "pulso": false, "transicion": "deslizar"},
+    {"tipo": "clip", "dur": 3.4, "archivo": "material/foto_donaciones_panetones_19.jpg", "camara": "alejar",
+     "texto": "Gracias a ustedes, este año podemos compartir", "posicion": "arriba", "pulso": false, "transicion": "zoom"},
+    {"tipo": "titulo", "dur": 3.0, "arriba": "¡FELIZ NAVIDAD!", "lineas": ["de parte de todo", "el equipo JetPort"], "sub": "Que a nadie le falte un abrazo", "estilo_fondo": "confeti", "transicion": "destello"},
+    {"tipo": "cta", "dur": 3, "fondo": "avion", "estilo_fondo": "ciudad"}
+  ]
+}
