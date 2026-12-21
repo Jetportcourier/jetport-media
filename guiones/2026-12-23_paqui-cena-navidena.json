@@ -1,10 +1,135 @@
 {
-  "musica_semilla": 40,
-  "escenas": [
-    {"tipo": "anim", "escena": "lupa", "dur": 3.2, "estilo_fondo": "puntos", "transicion": "ninguna", "texto": "Inspector: ¿y ese gorro de Papá Noel?", "resaltado": "¡Es mi uniforme navideño!"},
-    {"tipo": "anim", "escena": "aduana", "dur": 3.6, "estilo_fondo": "rayos", "transicion": "zoom", "texto": "¿Llegaré a la cena? ¿Llegaré a la cena?", "cambio": 2.1, "texto_despues": "¡Todo en regla!"},
-    {"tipo": "anim", "escena": "vuelo", "dur": 2.8, "estilo_fondo": "ciudad", "transicion": "barrido", "texto": "Modo trineo:", "resaltado": "¡activado!"},
-    {"tipo": "anim", "escena": "llegada", "dur": 2.8, "estilo_fondo": "confeti", "transicion": "destello", "texto": "¡Llegué a la cena navideña!", "resaltado": "¿Hay panetón?"},
-    {"tipo": "cta", "dur": 3, "transicion": "zoom"}
-  ]
+ "musica_semilla": 40,
+ "escenas": [
+  {
+   "tipo": "anim",
+   "escena": "lupa",
+   "dur": 6.0,
+   "estilo_fondo": "puntos",
+   "transicion": "ninguna",
+   "texto": "Inspector: ¿y ese gorro de Papá Noel?",
+   "resaltado": "¡Es mi uniforme navideño!",
+   "voces": [
+    [
+     0.1,
+     "material/voces/cena/i1.mp3"
+    ],
+    [
+     2.75,
+     "material/voces/cena/p1.mp3"
+    ]
+   ],
+   "lineas": [
+    [
+     0.24,
+     2.74,
+     "inspector",
+     "¿Y ese *gorro* de Papá Noel?"
+    ],
+    [
+     2.95,
+     5.79,
+     "paqui",
+     "¡Es mi uniforme *navideño*!"
+    ]
+   ],
+   "subt_cortos": true
+  },
+  {
+   "tipo": "anim",
+   "escena": "aduana",
+   "dur": 5.0,
+   "estilo_fondo": "rayos",
+   "transicion": "zoom",
+   "texto": "¿Llegaré a la cena? ¿Llegaré a la cena?",
+   "cambio": 3.4,
+   "texto_despues": "¡Todo en regla!",
+   "voces": [
+    [
+     0.1,
+     "material/voces/cena/p2.mp3"
+    ]
+   ],
+   "lineas": [
+    [
+     0.18,
+     2.86,
+     "paqui",
+     "¿Llegaré a la *cena*? ¿Llegaré a la cena?"
+    ],
+    [
+     3.46,
+     4.58,
+     "paqui",
+     "¡Todo en *regla*!"
+    ]
+   ],
+   "subt_cortos": true
+  },
+  {
+   "tipo": "anim",
+   "escena": "vuelo",
+   "dur": 3.5,
+   "estilo_fondo": "ciudad",
+   "transicion": "barrido",
+   "texto": "Modo trineo:",
+   "resaltado": "¡activado!",
+   "voces": [
+    [
+     0.1,
+     "material/voces/cena/p3.mp3"
+    ]
+   ],
+   "lineas": [
+    [
+     0.26,
+     1.42,
+     "paqui",
+     "¡Modo *trineo*!"
+    ],
+    [
+     1.54,
+     3.22,
+     "paqui",
+     "¡HO HO HO!"
+    ]
+   ],
+   "subt_cortos": true
+  },
+  {
+   "tipo": "anim",
+   "escena": "llegada",
+   "dur": 3.8,
+   "estilo_fondo": "confeti",
+   "transicion": "destello",
+   "texto": "¡Llegué a la cena navideña!",
+   "resaltado": "¿Hay panetón?",
+   "voces": [
+    [
+     0.1,
+     "material/voces/cena/p4.mp3"
+    ]
+   ],
+   "lineas": [
+    [
+     0.17,
+     2.1,
+     "paqui",
+     "¡Llegué a la cena *navideña*!"
+    ],
+    [
+     2.37,
+     3.46,
+     "paqui",
+     "¿Hay *panetón*?"
+    ]
+   ],
+   "subt_cortos": true
+  },
+  {
+   "tipo": "cta",
+   "dur": 3,
+   "transicion": "zoom"
+  }
+ ]
 }
