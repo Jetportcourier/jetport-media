@@ -59,3 +59,7 @@ los cortos hechos con ellas. NO usarlas hasta que lleguen tomas en HD; si hace f
 - foto_donaciones_canastas_20.jpg: canastas apiladas. RECORTADA: el original tenía bajo la mesa cajas con números legibles (760739, UN3481); no usar el original.
 - donaciones_canastas_21.mp4 (8,4 s, vertical, sin audio): paneo por las canastas (0–4 s) y los panetones con el banner (4,5–8,4 s).
 - foto_donaciones_auto_22.jpg: canastas y panetones en la maletera del auto (vertical). No se ve la placa.
+- foto_donaciones_fila_23.jpg: fila en la tienda con el carrito de canastas. Cabezas de otros clientes DIFUMINADAS (original sin difuminar: no usar).
+- foto_donaciones_tienda_24.jpg: canastas apiladas en la tienda (vertical).
+- donaciones_carrito_25.mp4 (3 s) y donaciones_carrito_26.mp4 (1,4 s): carrito lleno de canastas, sin personas.
+- Recibidos 21/12 y NO usados en donaciones: 3 clips de almacén/camión con cajas U-Haul y trabajadores (en /mnt/project-files/material/2026-12-21_donaciones/otros/); clip de cajas con notas amarillas/blancas: revisar que no se lean antes de usar.

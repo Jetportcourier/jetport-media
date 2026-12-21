@@ -1,0 +1,92 @@
+{
+ "musica": "navidad",
+ "musica_semilla": 1,
+ "whoosh": false,
+ "fondos": [
+  "confeti",
+  "ciudad",
+  "burbujas"
+ ],
+ "escenas": [
+  {
+   "tipo": "clip",
+   "dur": 3.0,
+   "archivo": "material/donaciones_carrito_25.mp4",
+   "inicio": 0,
+   "texto": "Así empezó nuestra Navidad solidaria",
+   "posicion": "arriba",
+   "pulso": false,
+   "transicion": "ninguna",
+   "voces": [
+    [
+     0.3,
+     "material/voces/donaciones2/n1.mp3"
+    ]
+   ]
+  },
+  {
+   "tipo": "clip",
+   "dur": 3.6,
+   "archivo": "material/foto_donaciones_tienda_24.jpg",
+   "camara": "subir",
+   "texto": "Canastas y panetones, con mucho cariño",
+   "posicion": "arriba",
+   "pulso": false,
+   "transicion": "barrido"
+  },
+  {
+   "tipo": "clip",
+   "dur": 2.6,
+   "archivo": "material/foto_donaciones_fila_23.jpg",
+   "estilo": "polaroid",
+   "pie": "¡A la fila!",
+   "angulo": 3,
+   "texto": "Carrito lleno... ¡y a la fila!",
+   "posicion": "arriba",
+   "pulso": false,
+   "transicion": "deslizar"
+  },
+  {
+   "tipo": "clip",
+   "dur": 1.5,
+   "archivo": "material/donaciones_carrito_26.mp4",
+   "inicio": 0,
+   "texto": "Todo para compartir",
+   "posicion": "arriba",
+   "pulso": false,
+   "transicion": "zoom"
+  },
+  {
+   "tipo": "titulo",
+   "dur": 3.4,
+   "arriba": "PARA COMPARTIR",
+   "lineas": [
+    "con quienes más",
+    "lo necesitan"
+   ],
+   "sub": "Navidad solidaria JetPort",
+   "estilo_fondo": "ciudad",
+   "transicion": "barrido",
+   "fondo": "avion"
+  },
+  {
+   "tipo": "titulo",
+   "dur": 3.2,
+   "arriba": "¡FELIZ NAVIDAD!",
+   "lineas": [
+    "Gracias a ustedes,",
+    "esta Navidad compartimos"
+   ],
+   "sub": "De todo el equipo JetPort",
+   "estilo_fondo": "confeti",
+   "transicion": "destello",
+   "fondo": "avion"
+  },
+  {
+   "tipo": "cta",
+   "dur": 3,
+   "fondo": "avion",
+   "estilo_fondo": "ciudad"
+  }
+ ]
+}
