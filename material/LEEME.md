@@ -58,3 +58,4 @@ los cortos hechos con ellas. NO usarlas hasta que lleguen tomas en HD; si hace f
 - foto_donaciones_panetones_19.jpg: panetones en bolsas rojas sobre cajas "Feliz Navidad", banner Jetport detrás. Lote del panetón visible (dato de producto, no de cliente).
 - foto_donaciones_canastas_20.jpg: canastas apiladas. RECORTADA: el original tenía bajo la mesa cajas con números legibles (760739, UN3481); no usar el original.
 - donaciones_canastas_21.mp4 (8,4 s, vertical, sin audio): paneo por las canastas (0–4 s) y los panetones con el banner (4,5–8,4 s).
+- foto_donaciones_auto_22.jpg: canastas y panetones en la maletera del auto (vertical). No se ve la placa.
