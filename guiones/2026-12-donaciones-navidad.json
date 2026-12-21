@@ -76,5 +76,7 @@
       "fondo": "avion",
       "estilo_fondo": "ciudad"
     }
-  ]
+  ],
+  "musica": "navidad",
+  "whoosh": false
 }

@@ -1536,7 +1536,8 @@ def main():
     tmp = tempfile.mkdtemp()
     wav, muda = os.path.join(tmp, "m.wav"), os.path.join(tmp, "v.mp4")
     aqui = os.path.dirname(os.path.abspath(__file__))
-    subprocess.run([sys.executable, os.path.join(aqui, "musica.py"), wav, str(total),
+    pista = "musica_navidad.py" if guion.get("musica") == "navidad" else "musica.py"   # "musica": "navidad" = pista navideña emotiva
+    subprocess.run([sys.executable, os.path.join(aqui, pista), wav, str(total),
                     str(guion.get("musica_semilla", 7))], check=True)
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                           "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264",
