@@ -1,83 +1,149 @@
 {
- "musica_semilla": 31,
- "fondos": [
-  "confeti",
-  "patron",
-  "rayos",
-  "ciudad",
-  "burbujas",
-  "puntos"
- ],
- "escenas": [
-  {
-   "tipo": "anim",
-   "escena": "hola",
-   "dur": 3.0,
-   "estilo_fondo": "confeti",
-   "transicion": "ninguna",
-   "texto": "¡Hola, soy Paqui!",
-   "resaltado": "¿Ya tienes tus cábalas?"
-  },
-  {
-   "tipo": "titulo",
-   "dur": 3.5,
-   "arriba": "CÁBALAS DE AÑO NUEVO",
-   "lineas": [
-    "del que compra",
-    "en USA"
-   ],
-   "sub": "Guárdalo para tu próxima compra",
-   "fondo": "tienda"
-  },
-  {
-   "tipo": "punto",
-   "dur": 4.6,
-   "numero": "1",
-   "etiqueta": "CÁBALA",
-   "titulo": "Vuelta con la maleta",
-   "texto": "Mejor tu casillero en Miami: tu compra viaja por ti.",
-   "fondo": "avion"
-  },
-  {
-   "tipo": "punto",
-   "dur": 4.6,
-   "numero": "2",
-   "etiqueta": "CÁBALA",
-   "titulo": "Algo amarillo",
-   "texto": "Para la buena suerte: revisa que tu dirección esté completa.",
-   "fondo": "cajas"
-  },
-  {
-   "tipo": "punto",
-   "dur": 4.6,
-   "numero": "3",
-   "etiqueta": "CÁBALA",
-   "titulo": "12 uvas, 12 deseos",
-   "texto": "Haz tu lista y espera las ofertas para comprar.",
-   "fondo": "tienda"
-  },
-  {
-   "tipo": "punto",
-   "dur": 4.6,
-   "numero": "4",
-   "etiqueta": "CÁBALA",
-   "titulo": "Lentejas para la plata",
-   "texto": "Antes de pagar, revisa el total con impuestos y envío.",
-   "fondo": "ruta"
-  },
-  {
-   "tipo": "anim",
-   "escena": "llegada",
-   "dur": 2.8,
-   "estilo_fondo": "confeti",
-   "transicion": "destello",
-   "texto": "Esta noche:",
-   "resaltado": "¡Feliz Año Nuevo!"
-  },
-  {
-   "tipo": "cta",
-   "dur": 4.5,
-   "modo": "escribenos"
-  }
- ]
+  "musica_semilla": 31,
+  "fondos": [
+    "confeti",
+    "patron",
+    "rayos",
+    "ciudad",
+    "burbujas",
+    "puntos"
+  ],
+  "escenas": [
+    {
+      "tipo": "anim",
+      "escena": "hola",
+      "dur": 3.4,
+      "estilo_fondo": "confeti",
+      "transicion": "ninguna",
+      "texto": "¡Hola, soy Paqui!",
+      "resaltado": "¿Ya tienes tus cábalas?",
+      "voces": [
+        [
+          0.1,
+          "material/voces/cabalas/b0.mp3"
+        ]
+      ],
+      "lineas": [
+        [
+          0.17,
+          1.62,
+          "paqui",
+          "¡Hola, soy *Paqui*!"
+        ],
+        [
+          1.78,
+          3.3,
+          "paqui",
+          "¿Ya tienes tus *cábalas*?"
+        ]
+      ],
+      "subt_cortos": true
+    },
+    {
+      "tipo": "titulo",
+      "dur": 3.6,
+      "arriba": "CÁBALAS DE AÑO NUEVO",
+      "lineas": [
+        "del que compra",
+        "en USA"
+      ],
+      "sub": "Guárdalo para tu próxima compra",
+      "fondo": "tienda"
+    },
+    {
+      "tipo": "punto",
+      "dur": 6.6,
+      "numero": "1",
+      "etiqueta": "CÁBALA",
+      "titulo": "Vuelta con la maleta",
+      "texto": "Mejor tu casillero en Miami: tu compra viaja por ti.",
+      "fondo": "avion",
+      "voces": [
+        [
+          0.1,
+          "material/voces/cabalas/b1.mp3"
+        ]
+      ]
+    },
+    {
+      "tipo": "punto",
+      "dur": 6.4,
+      "numero": "2",
+      "etiqueta": "CÁBALA",
+      "titulo": "Algo amarillo",
+      "texto": "Para la buena suerte: revisa que tu dirección esté completa.",
+      "fondo": "cajas",
+      "voces": [
+        [
+          0.1,
+          "material/voces/cabalas/b2.mp3"
+        ]
+      ]
+    },
+    {
+      "tipo": "punto",
+      "dur": 6.7,
+      "numero": "3",
+      "etiqueta": "CÁBALA",
+      "titulo": "12 uvas, 12 deseos",
+      "texto": "Haz tu lista y espera las ofertas para comprar.",
+      "fondo": "tienda",
+      "voces": [
+        [
+          0.1,
+          "material/voces/cabalas/b3.mp3"
+        ]
+      ]
+    },
+    {
+      "tipo": "punto",
+      "dur": 6.9,
+      "numero": "4",
+      "etiqueta": "CÁBALA",
+      "titulo": "Lentejas para la plata",
+      "texto": "Antes de pagar, revisa el total con impuestos y envío.",
+      "fondo": "ruta",
+      "voces": [
+        [
+          0.1,
+          "material/voces/cabalas/b4.mp3"
+        ]
+      ]
+    },
+    {
+      "tipo": "anim",
+      "escena": "llegada",
+      "dur": 3.6,
+      "estilo_fondo": "confeti",
+      "transicion": "destello",
+      "texto": "Esta noche:",
+      "resaltado": "¡Feliz Año Nuevo!",
+      "voces": [
+        [
+          0.1,
+          "material/voces/cabalas/b5.mp3"
+        ]
+      ],
+      "lineas": [
+        [
+          0.26,
+          1.38,
+          "paqui",
+          "Y esta *noche*..."
+        ],
+        [
+          1.54,
+          3.4,
+          "paqui",
+          "¡Feliz *Año Nuevo*!"
+        ]
+      ],
+      "subt_cortos": true
+    },
+    {
+      "tipo": "cta",
+      "dur": 4.5,
+      "modo": "escribenos"
+    }
+  ]
 }
