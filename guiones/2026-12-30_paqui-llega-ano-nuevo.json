@@ -1,0 +1,131 @@
+{
+  "musica_semilla": 36,
+  "escenas": [
+    {
+      "tipo": "anim",
+      "escena": "fila",
+      "dur": 4.4,
+      "estilo_fondo": "rayos",
+      "transicion": "ninguna",
+      "texto": "30 de diciembre. Paqui en la fila:",
+      "resaltado": "¿llegaré para Año Nuevo?",
+      "voces": [
+        [
+          0.1,
+          "material/voces/anonuevo/a1.mp3"
+        ]
+      ],
+      "lineas": [
+        [
+          0.42,
+          2.2,
+          "paqui",
+          "30 de *diciembre*..."
+        ],
+        [
+          2.34,
+          4.1,
+          "paqui",
+          "¿Llegaré para *Año Nuevo*?"
+        ]
+      ],
+      "subt_cortos": true
+    },
+    {
+      "tipo": "anim",
+      "escena": "aduana",
+      "dur": 5.0,
+      "estilo_fondo": "puntos",
+      "transicion": "zoom",
+      "texto": "Revisión... no estés nervioso, no estés nervioso",
+      "cambio": 3.25,
+      "texto_despues": "¡Todo en regla!",
+      "voces": [
+        [
+          0.1,
+          "material/voces/anonuevo/a2.mp3"
+        ]
+      ],
+      "lineas": [
+        [
+          0.18,
+          3.1,
+          "paqui",
+          "No estés *nervioso*, no estés nervioso..."
+        ],
+        [
+          3.29,
+          4.7,
+          "paqui",
+          "¡Todo en *regla*!"
+        ]
+      ],
+      "subt_cortos": true
+    },
+    {
+      "tipo": "anim",
+      "escena": "vuelo",
+      "dur": 4.2,
+      "estilo_fondo": "ciudad",
+      "transicion": "barrido",
+      "texto": "Modo cohete:",
+      "resaltado": "¡3, 2, 1...!",
+      "voces": [
+        [
+          0.1,
+          "material/voces/anonuevo/a3.mp3"
+        ]
+      ],
+      "lineas": [
+        [
+          0.26,
+          1.4,
+          "paqui",
+          "¡Modo *cohete*!"
+        ],
+        [
+          1.54,
+          4.0,
+          "paqui",
+          "¡3, 2, 1...!"
+        ]
+      ],
+      "subt_cortos": true
+    },
+    {
+      "tipo": "anim",
+      "escena": "llegada",
+      "dur": 4.5,
+      "estilo_fondo": "confeti",
+      "transicion": "destello",
+      "texto": "¡Llegué antes de las 12!",
+      "resaltado": "¡Feliz 2027!",
+      "voces": [
+        [
+          0.1,
+          "material/voces/anonuevo/a4.mp3"
+        ]
+      ],
+      "lineas": [
+        [
+          0.18,
+          1.9,
+          "paqui",
+          "¡Llegué antes de las *12*!"
+        ],
+        [
+          2.02,
+          4.2,
+          "paqui",
+          "¡Feliz *2027*!"
+        ]
+      ],
+      "subt_cortos": true
+    },
+    {
+      "tipo": "cta",
+      "dur": 3,
+      "transicion": "zoom"
+    }
+  ]
+}
