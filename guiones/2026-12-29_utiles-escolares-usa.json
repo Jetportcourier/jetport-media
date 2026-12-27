@@ -1,0 +1,77 @@
+{
+ "musica_semilla": 26,
+ "fondos": [
+  "burbujas",
+  "ciudad",
+  "confeti",
+  "patron",
+  "rayos",
+  "puntos"
+ ],
+ "escenas": [
+  {
+   "tipo": "titulo",
+   "dur": 3.8,
+   "arriba": "¿LA LISTA DE ÚTILES EN MARZO?",
+   "lineas": [
+    "Cómprala en USA",
+    "desde enero"
+   ],
+   "sub": "Guárdalo para tu próxima compra",
+   "fondo": "tienda"
+  },
+  {
+   "tipo": "punto",
+   "dur": 4.6,
+   "numero": "1",
+   "etiqueta": "PASO",
+   "titulo": "Haz tu lista",
+   "texto": "Mochila, lonchera, zapatillas: anota tallas y modelos.",
+   "fondo": "cajas"
+  },
+  {
+   "tipo": "punto",
+   "dur": 4.6,
+   "numero": "2",
+   "etiqueta": "PASO",
+   "titulo": "Compra con tiempo",
+   "texto": "En enero comparas tranquilo y evitas el apuro de marzo.",
+   "fondo": "tienda"
+  },
+  {
+   "tipo": "punto",
+   "dur": 4.6,
+   "numero": "3",
+   "etiqueta": "PASO",
+   "titulo": "Tu casillero",
+   "texto": "Pon tu dirección de Miami como dirección de envío.",
+   "fondo": "avion"
+  },
+  {
+   "tipo": "punto",
+   "dur": 4.6,
+   "numero": "4",
+   "etiqueta": "OJO",
+   "titulo": "Baterías de litio",
+   "texto": "Sueltas tienen restricciones: consúltanos antes de comprar.",
+   "fondo": "ruta"
+  },
+  {
+   "tipo": "clip",
+   "dur": 2.8,
+   "archivo": "material/foto_companero_desempaca_14.jpg",
+   "estilo": "polaroid",
+   "angulo": -4,
+   "pie": "¡Llegó!",
+   "texto": "Y en Lima:",
+   "resaltado": "¡listo para marzo!",
+   "posicion": "arriba",
+   "transicion": "destello"
+  },
+  {
+   "tipo": "cta",
+   "dur": 4.5,
+   "modo": "escribenos"
+  }
+ ]
+}

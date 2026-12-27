@@ -1,0 +1,83 @@
+{
+ "musica_semilla": 31,
+ "fondos": [
+  "confeti",
+  "patron",
+  "rayos",
+  "ciudad",
+  "burbujas",
+  "puntos"
+ ],
+ "escenas": [
+  {
+   "tipo": "anim",
+   "escena": "hola",
+   "dur": 3.0,
+   "estilo_fondo": "confeti",
+   "transicion": "ninguna",
+   "texto": "¡Hola, soy Paqui!",
+   "resaltado": "¿Ya tienes tus cábalas?"
+  },
+  {
+   "tipo": "titulo",
+   "dur": 3.5,
+   "arriba": "CÁBALAS DE AÑO NUEVO",
+   "lineas": [
+    "del que compra",
+    "en USA"
+   ],
+   "sub": "Guárdalo para tu próxima compra",
+   "fondo": "tienda"
+  },
+  {
+   "tipo": "punto",
+   "dur": 4.6,
+   "numero": "1",
+   "etiqueta": "CÁBALA",
+   "titulo": "Vuelta con la maleta",
+   "texto": "Mejor tu casillero en Miami: tu compra viaja por ti.",
+   "fondo": "avion"
+  },
+  {
+   "tipo": "punto",
+   "dur": 4.6,
+   "numero": "2",
+   "etiqueta": "CÁBALA",
+   "titulo": "Algo amarillo",
+   "texto": "Para la buena suerte: revisa que tu dirección esté completa.",
+   "fondo": "cajas"
+  },
+  {
+   "tipo": "punto",
+   "dur": 4.6,
+   "numero": "3",
+   "etiqueta": "CÁBALA",
+   "titulo": "12 uvas, 12 deseos",
+   "texto": "Haz tu lista y espera las ofertas para comprar.",
+   "fondo": "tienda"
+  },
+  {
+   "tipo": "punto",
+   "dur": 4.6,
+   "numero": "4",
+   "etiqueta": "CÁBALA",
+   "titulo": "Lentejas para la plata",
+   "texto": "Antes de pagar, revisa el total con impuestos y envío.",
+   "fondo": "ruta"
+  },
+  {
+   "tipo": "anim",
+   "escena": "llegada",
+   "dur": 2.8,
+   "estilo_fondo": "confeti",
+   "transicion": "destello",
+   "texto": "Esta noche:",
+   "resaltado": "¡Feliz Año Nuevo!"
+  },
+  {
+   "tipo": "cta",
+   "dur": 4.5,
+   "modo": "escribenos"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "musica_semilla": 21,
+ "escenas": [
+  {
+   "tipo": "clip",
+   "dur": 2.8,
+   "archivo": "material/camion_puertas_27.mp4",
+   "inicio": 0.0,
+   "texto": "Última semana del año:",
+   "resaltado": "¡a abrir el camión!",
+   "posicion": "arriba",
+   "transicion": "ninguna"
+  },
+  {
+   "tipo": "clip",
+   "dur": 2.0,
+   "archivo": "material/carga_caja_28.mp4",
+   "inicio": 0.0,
+   "texto": "Las últimas cajas",
+   "resaltado": "¡del año!",
+   "posicion": "arriba",
+   "transicion": "sacudida"
+  },
+  {
+   "tipo": "clip",
+   "dur": 2.6,
+   "archivo": "material/foto_uhaul_02.jpg",
+   "camara": "paneo_izq",
+   "texto": "Y el 2027",
+   "resaltado": "¡ya viene cargado!",
+   "posicion": "arriba",
+   "transicion": "giro"
+  },
+  {
+   "tipo": "cta",
+   "dur": 3,
+   "transicion": "destello"
+  }
+ ]
+}

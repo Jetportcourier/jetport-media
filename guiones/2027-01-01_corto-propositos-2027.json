@@ -1,0 +1,42 @@
+{
+ "musica_semilla": 29,
+ "escenas": [
+  {
+   "tipo": "clip",
+   "dur": 2.6,
+   "archivo": "material/foto_balanza_04.jpg",
+   "estilo": "polaroid",
+   "angulo": -4,
+   "pie": "Propósito 2027",
+   "texto": "Yo el 1 de enero:",
+   "resaltado": "¡este año AHORRO!",
+   "posicion": "arriba",
+   "transicion": "ninguna"
+  },
+  {
+   "tipo": "clip",
+   "dur": 2.4,
+   "archivo": "material/foto_cajas_rincon_17.jpg",
+   "camara": "subir",
+   "texto": "Yo el 2 de enero:",
+   "resaltado": "¿y si veo ofertas?",
+   "posicion": "arriba",
+   "transicion": "sacudida"
+  },
+  {
+   "tipo": "clip",
+   "dur": 2.6,
+   "archivo": "material/foto_camion_sacos_11.jpg",
+   "camara": "acercar",
+   "texto": "Yo el 3 de enero:",
+   "resaltado": "¿ya llegó lo mío?",
+   "posicion": "arriba",
+   "transicion": "destello"
+  },
+  {
+   "tipo": "cta",
+   "dur": 3,
+   "transicion": "destello"
+  }
+ ]
+}

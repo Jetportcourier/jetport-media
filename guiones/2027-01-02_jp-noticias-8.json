@@ -1,0 +1,821 @@
+{
+ "musica_semilla": 38,
+ "escenas": [
+  {
+   "tipo": "anim",
+   "escena": "show",
+   "dur": 4.6,
+   "transicion": "ninguna",
+   "subt_cortos": true,
+   "lineas": [
+    [
+     0.17,
+     1.14,
+     "lucho",
+     "¡*Último* minuto!"
+    ],
+    [
+     1.38,
+     4.3,
+     "lucho",
+     "¡Arrancó el *2027* en JP Noticias!"
+    ]
+   ],
+   "props": [
+    {
+     "tipo": "estudio"
+    },
+    {
+     "tipo": "pantalla",
+     "e": "🎆",
+     "titulo": "¡2027!",
+     "sub": "Primer noticiero del año",
+     "fondo": [
+      190,
+      20,
+      40
+     ],
+     "fondo2": [
+      70,
+      5,
+      20
+     ]
+    },
+    {
+     "tipo": "sirena",
+     "hasta": 1.6
+    },
+    {
+     "tipo": "mesa"
+    },
+    {
+     "tipo": "zocalo",
+     "tag": "ÚLTIMO MINUTO",
+     "texto": "Primer noticiero del 2027",
+     "desde": 0.3
+    },
+    {
+     "tipo": "ticker",
+     "textos": [
+      "¡FELIZ 2027!",
+      "NOVIEMBRE: IMPORTACIONES CRECIERON 32%",
+      "COURIER: HASTA US$200 FOB SIN TRIBUTOS",
+      "SÍGUENOS: @JETPORTCOURIER"
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "quien": "lucho",
+     "x": 540,
+     "y": 1420,
+     "s": 120,
+     "z": 1,
+     "expr": [
+      [
+       0,
+       "sorpresa"
+      ],
+      [
+       1.6,
+       "serio"
+      ]
+     ],
+     "brazos": [
+      [
+       0,
+       "golpe"
+      ],
+      [
+       1.4,
+       "senala"
+      ]
+     ]
+    }
+   ],
+   "sacudir": [
+    [
+     0,
+     0.7,
+     18
+    ]
+   ],
+   "sfx": [
+    [
+     0,
+     "sirena"
+    ],
+    [
+     0.2,
+     "sello"
+    ]
+   ]
+  },
+  {
+   "tipo": "anim",
+   "escena": "show",
+   "dur": 2.1,
+   "transicion": "zoom",
+   "props": [
+    {
+     "tipo": "intro",
+     "sub": "Episodio 8"
+    }
+   ],
+   "actores": [],
+   "sfx": [
+    [
+     0.05,
+     "jingle"
+    ]
+   ]
+  },
+  {
+   "tipo": "anim",
+   "escena": "show",
+   "dur": 9.3,
+   "transicion": "barrido",
+   "subt_cortos": true,
+   "lineas": [
+    [
+     0.1,
+     1.46,
+     "lucho",
+     "*Primera* noticia:"
+    ],
+    [
+     1.54,
+     5.7,
+     "lucho",
+     "según la SUNAT, en noviembre las *importaciones* crecieron 32%."
+    ],
+    [
+     6.1,
+     8.9,
+     "lucho",
+     "¡Cada vez más peruanos *compran afuera*!"
+    ]
+   ],
+   "props": [
+    {
+     "tipo": "estudio"
+    },
+    {
+     "tipo": "pantalla",
+     "e": "📈",
+     "titulo": "+32%",
+     "sub": "Importaciones · noviembre",
+     "tam": 110
+    },
+    {
+     "tipo": "mesa"
+    },
+    {
+     "tipo": "zocalo",
+     "tag": "ECONOMÍA",
+     "texto": "SUNAT: importaciones +32% en noviembre",
+     "desde": 0.38
+    },
+    {
+     "tipo": "ticker",
+     "textos": [
+      "¡FELIZ 2027!",
+      "NOVIEMBRE: IMPORTACIONES CRECIERON 32%",
+      "COURIER: HASTA US$200 FOB SIN TRIBUTOS",
+      "SÍGUENOS: @JETPORTCOURIER"
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "quien": "lucho",
+     "x": 540,
+     "y": 1420,
+     "s": 120,
+     "z": 1,
+     "expr": [
+      [
+       0.0,
+       "serio"
+      ],
+      [
+       5.66,
+       "sorpresa"
+      ],
+      [
+       6.91,
+       "risa"
+      ]
+     ],
+     "brazos": [
+      [
+       0.0,
+       "papeles"
+      ],
+      [
+       1.63,
+       "senala"
+      ],
+      [
+       5.66,
+       "arriba"
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     0.13,
+     "swish"
+    ],
+    [
+     5.66,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "tipo": "anim",
+   "escena": "show",
+   "dur": 3.6,
+   "transicion": "zoom",
+   "subt_cortos": true,
+   "lineas": [
+    [
+     0.1,
+     2.34,
+     "lucho",
+     "Vamos a la *aduana* con..."
+    ],
+    [
+     2.6,
+     3.14,
+     "lucho",
+     "¡*Vale*!"
+    ]
+   ],
+   "props": [
+    {
+     "tipo": "estudio"
+    },
+    {
+     "tipo": "pantalla",
+     "e": "🛃",
+     "titulo": "ADUANA",
+     "sub": "En vivo desde Lima"
+    },
+    {
+     "tipo": "mesa"
+    },
+    {
+     "tipo": "zocalo",
+     "tag": "ENLACE",
+     "texto": "En vivo desde la aduana",
+     "desde": 0.3
+    },
+    {
+     "tipo": "ticker",
+     "textos": [
+      "¡FELIZ 2027!",
+      "NOVIEMBRE: IMPORTACIONES CRECIERON 32%",
+      "COURIER: HASTA US$200 FOB SIN TRIBUTOS",
+      "SÍGUENOS: @JETPORTCOURIER"
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "quien": "lucho",
+     "x": 540,
+     "y": 1420,
+     "s": 120,
+     "z": 1,
+     "expr": "feliz",
+     "brazos": [
+      [
+       0,
+       "habla"
+      ],
+      [
+       2.5,
+       "senala"
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     2.6,
+     "swish"
+    ]
+   ]
+  },
+  {
+   "tipo": "anim",
+   "escena": "show",
+   "dur": 13.5,
+   "transicion": "deslizar",
+   "subt_cortos": true,
+   "lineas": [
+    [
+     0.28,
+     1.36,
+     "vale",
+     "¡Gracias, *Lucho*!"
+    ],
+    [
+     1.56,
+     6.9,
+     "vale",
+     "Por ahora, por courier, hasta *200 dólares* FOB no pagas tributos."
+    ],
+    [
+     7.1,
+     10.9,
+     "vale",
+     "La SUNAT *evalúa* este régimen: te avisamos si cambia."
+    ],
+    [
+     11.3,
+     13.0,
+     "vale",
+     "¡Compra *informado*!"
+    ]
+   ],
+   "props": [
+    {
+     "tipo": "aduana_set"
+    },
+    {
+     "tipo": "en_vivo",
+     "lugar": "LIMA"
+    },
+    {
+     "tipo": "zocalo",
+     "tag": "EN VIVO",
+     "texto": "Vale · reportera de aduanas",
+     "desde": 0.6
+    },
+    {
+     "tipo": "ticker",
+     "textos": [
+      "¡FELIZ 2027!",
+      "NOVIEMBRE: IMPORTACIONES CRECIERON 32%",
+      "COURIER: HASTA US$200 FOB SIN TRIBUTOS",
+      "SÍGUENOS: @JETPORTCOURIER"
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "quien": "vale",
+     "x": [
+      [
+       0.0,
+       1300
+      ],
+      [
+       0.75,
+       540
+      ]
+     ],
+     "y": 1500,
+     "s": 120,
+     "z": 1,
+     "expr": [
+      [
+       0.0,
+       "feliz"
+      ],
+      [
+       7.2,
+       "guino"
+      ],
+      [
+       8.4,
+       "feliz"
+      ],
+      [
+       10.35,
+       "risa"
+      ]
+     ],
+     "brazos": [
+      [
+       0.0,
+       "habla"
+      ],
+      [
+       2.1,
+       "tablet"
+      ],
+      [
+       7.2,
+       "habla"
+      ],
+      [
+       10.35,
+       "pulgar"
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     0.15,
+     "swish"
+    ],
+    [
+     10.35,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "tipo": "anim",
+   "escena": "show",
+   "dur": 3.4,
+   "transicion": "barrido",
+   "subt_cortos": true,
+   "lineas": [
+    [
+     0.1,
+     1.38,
+     "lucho",
+     "Y desde *Miami*..."
+    ],
+    [
+     1.46,
+     2.5,
+     "lucho",
+     "¡*Jetito*!"
+    ]
+   ],
+   "props": [
+    {
+     "tipo": "estudio"
+    },
+    {
+     "tipo": "pantalla",
+     "e": "✈️",
+     "titulo": "MIAMI",
+     "sub": "En vivo"
+    },
+    {
+     "tipo": "mesa"
+    },
+    {
+     "tipo": "zocalo",
+     "tag": "ENLACE",
+     "texto": "En vivo desde Miami",
+     "desde": 0.3
+    },
+    {
+     "tipo": "ticker",
+     "textos": [
+      "¡FELIZ 2027!",
+      "NOVIEMBRE: IMPORTACIONES CRECIERON 32%",
+      "COURIER: HASTA US$200 FOB SIN TRIBUTOS",
+      "SÍGUENOS: @JETPORTCOURIER"
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "quien": "lucho",
+     "x": 540,
+     "y": 1420,
+     "s": 120,
+     "z": 1,
+     "expr": "feliz",
+     "brazos": [
+      [
+       0,
+       "habla"
+      ],
+      [
+       1.9,
+       "senala"
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     2.0,
+     "swish"
+    ]
+   ]
+  },
+  {
+   "tipo": "anim",
+   "escena": "show",
+   "dur": 8.2,
+   "transicion": "deslizar",
+   "subt_cortos": true,
+   "lineas": [
+    [
+     0.28,
+     3.56,
+     "jetito",
+     "¡Lucho! En Miami ya llegan las compras de *Reyes*..."
+    ],
+    [
+     3.79,
+     5.8,
+     "jetito",
+     "¡Uy! ¡Se me vinieron las *cajas*!"
+    ],
+    [
+     6.52,
+     7.56,
+     "jetito",
+     "¡Devuelvo la *señal*!"
+    ]
+   ],
+   "props": [
+    {
+     "tipo": "almacen"
+    },
+    {
+     "tipo": "cajas_caen",
+     "desde": 3.28,
+     "n": 14,
+     "cada": 0.13,
+     "techo": 1150,
+     "semilla": 47,
+     "capa": "atras"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📦",
+     "x": 560,
+     "y": 930,
+     "r": 200,
+     "anim": "cae",
+     "desde": 3.92,
+     "hasta": 8.2,
+     "capa": "frente"
+    },
+    {
+     "tipo": "emoji",
+     "e": "💫",
+     "x": 560,
+     "y": 700,
+     "r": 120,
+     "anim": "gira",
+     "desde": 4.56,
+     "hasta": 8.2,
+     "capa": "frente"
+    },
+    {
+     "tipo": "en_vivo",
+     "lugar": "MIAMI"
+    },
+    {
+     "tipo": "zocalo",
+     "tag": "EN VIVO",
+     "texto": "Jetito · reportero en Miami",
+     "desde": 0.36
+    },
+    {
+     "tipo": "ticker",
+     "textos": [
+      "¡FELIZ 2027!",
+      "NOVIEMBRE: IMPORTACIONES CRECIERON 32%",
+      "COURIER: HASTA US$200 FOB SIN TRIBUTOS",
+      "SÍGUENOS: @JETPORTCOURIER"
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "quien": "jetito",
+     "x": [
+      [
+       0.0,
+       1300
+      ],
+      [
+       0.55,
+       560
+      ]
+     ],
+     "y": 1150,
+     "s": 215,
+     "dir": -1,
+     "mov": [
+      [
+       0,
+       "quieto"
+      ],
+      [
+       0.6,
+       "flota"
+      ],
+      [
+       4.3,
+       "tiembla"
+      ],
+      [
+       6.2,
+       "flota"
+      ]
+     ],
+     "expr": [
+      [
+       0.0,
+       "feliz"
+      ],
+      [
+       3.92,
+       "panico"
+      ],
+      [
+       5.74,
+       "risa"
+      ]
+     ],
+     "z": 0
+    }
+   ],
+   "sacudir": [
+    [
+     3.917777777777777,
+     4.555555555555555,
+     16
+    ]
+   ],
+   "sfx": [
+    [
+     0.09,
+     "swish"
+    ],
+    [
+     3.96,
+     "crash"
+    ],
+    [
+     4.56,
+     "boing"
+    ]
+   ]
+  },
+  {
+   "tipo": "anim",
+   "escena": "show",
+   "dur": 7.1,
+   "transicion": "zoom",
+   "subt_cortos": true,
+   "lineas": [
+    [
+     0.28,
+     3.96,
+     "paqui",
+     "Mi propósito 2027: ¡llegar *rapidito* a tu casa!"
+    ],
+    [
+     4.26,
+     6.74,
+     "lucho",
+     "¡*Síguenos* para más JP Noticias!"
+    ]
+   ],
+   "props": [
+    {
+     "tipo": "estudio"
+    },
+    {
+     "tipo": "pantalla",
+     "e": "🎯",
+     "titulo": "METAS 2027",
+     "sub": "Propósitos",
+     "tam": 100
+    },
+    {
+     "tipo": "mesa"
+    },
+    {
+     "tipo": "zocalo",
+     "tag": "INVITADO",
+     "texto": "Paqui · mascota de Jetport",
+     "color_tag": [
+      255,
+      122,
+      26
+     ],
+     "parpadea": false,
+     "desde": 0.38
+    },
+    {
+     "tipo": "ticker",
+     "textos": [
+      "¡FELIZ 2027!",
+      "NOVIEMBRE: IMPORTACIONES CRECIERON 32%",
+      "COURIER: HASTA US$200 FOB SIN TRIBUTOS",
+      "SÍGUENOS: @JETPORTCOURIER"
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "quien": "lucho",
+     "x": 360,
+     "y": 1420,
+     "s": 120,
+     "z": 1,
+     "expr": [
+      [
+       0.0,
+       "sorpresa"
+      ],
+      [
+       1.01,
+       "feliz"
+      ],
+      [
+       4.06,
+       "risa"
+      ]
+     ],
+     "brazos": [
+      [
+       0.0,
+       "arriba"
+      ],
+      [
+       1.01,
+       "mesa"
+      ],
+      [
+       4.06,
+       "saluda"
+      ]
+     ]
+    },
+    {
+     "quien": "paqui",
+     "x": 800,
+     "y": 1330,
+     "s": 200,
+     "desde": 0.1,
+     "mov": [
+      [
+       0,
+       "pop"
+      ],
+      [
+       1.0,
+       "salta"
+      ],
+      [
+       3.2,
+       "baila"
+      ]
+     ],
+     "expr": [
+      [
+       0.0,
+       "feliz"
+      ],
+      [
+       4.06,
+       "risa"
+      ]
+     ],
+     "brazos": [
+      [
+       0.0,
+       "arriba"
+      ],
+      [
+       1.27,
+       "habla"
+      ]
+     ],
+     "mirar": [
+      -1,
+      0
+     ],
+     "sombra": false,
+     "z": 2
+    }
+   ],
+   "sfx": [
+    [
+     0.13,
+     "pop"
+    ],
+    [
+     4.06,
+     "tada"
+    ]
+   ]
+  },
+  {
+   "tipo": "cta",
+   "dur": 3,
+   "transicion": "zoom"
+  }
+ ]
+}

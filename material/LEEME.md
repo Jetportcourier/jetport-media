@@ -63,3 +63,9 @@ los cortos hechos con ellas. NO usarlas hasta que lleguen tomas en HD; si hace f
 - foto_donaciones_tienda_24.jpg: canastas apiladas en la tienda (vertical).
 - donaciones_carrito_25.mp4 (3 s) y donaciones_carrito_26.mp4 (1,4 s): carrito lleno de canastas, sin personas.
 - Recibidos 21/12 y NO usados en donaciones: 3 clips de almacén/camión con cajas U-Haul y trabajadores (en /mnt/project-files/material/2026-12-21_donaciones/otros/); clip de cajas con notas amarillas/blancas: revisar que no se lean antes de usar.
+
+## Clips 21/12/2026 (lote U-Haul/camión, guardados el 21/12)
+- camion_puertas_27.mp4 (12,3 s, 474x850): compañero abre las puertas del camión con cajas U-Haul (0–4 s útil). Desde ~5 s se acerca a cajas con hojas blancas/amarillas: NO usar ese tramo.
+- carga_caja_28.mp4 (2 s): compañero lleva una caja al camión (sin etiquetas legibles).
+- Clip de cajas con notas amarillas/blancas en almacén (no copiado): hojas pegadas muy cerca, no usar.
+- AVISO 27/12: foto_paquetes_piso_16 con zoom/diagonal muestra números de caja legibles (718537, 722235): solo sin zoom o no usar.
